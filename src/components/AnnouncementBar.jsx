@@ -1,8 +1,8 @@
-import { ArrowRight, Sparkles, Trophy, Tag } from 'lucide-react'
+import { ArrowRight, Sparkles, Tag } from 'lucide-react'
 import siteConfig from '../config/siteConfig'
 
 export default function AnnouncementBar() {
-  const { prizePool, registrationUrl, pricing } = siteConfig
+  const { registrationUrl, pricing } = siteConfig
   const isEarlyBird = pricing.isEarlyBirdActive()
 
   return (
@@ -18,8 +18,8 @@ export default function AnnouncementBar() {
           className="group inline-flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-brand-light hover:text-brand-gold transition-colors duration-200"
           aria-label={
             isEarlyBird
-              ? `Early Bird Offer: Register for ${pricing.earlyBirdPriceFormatted} instead of ${pricing.regularPriceFormatted}. Valid till ${pricing.earlyBirdDeadlineShort}. Total Prize Pool: ${prizePool.totalFormatted}.`
-              : `Auditions Open for Miss Satyabhama Traditional Fashion Show. Register for ${pricing.regularPriceFormatted}. Total Prize Pool: ${prizePool.totalFormatted}.`
+              ? `Early Bird Offer: Register for ${pricing.earlyBirdPriceFormatted} instead of ${pricing.regularPriceFormatted}. Valid till ${pricing.earlyBirdDeadlineShort}.`
+              : `Auditions Open for Miss Satyabhama Traditional Fashion Show. Register for ${pricing.regularPriceFormatted}.`
           }
         >
           {isEarlyBird ? (
@@ -38,11 +38,6 @@ export default function AnnouncementBar() {
               <span className="text-brand-light/80 font-medium">
                 Valid till {pricing.earlyBirdDeadlineShort}
               </span>
-              <span className="hidden sm:inline text-brand-border">|</span>
-              <span className="inline-flex items-center gap-1 text-brand-gold font-semibold">
-                <Trophy className="w-3 h-3 text-brand-gold" />
-                Prize Pool: {prizePool.totalFormatted}
-              </span>
             </>
           ) : (
             <>
@@ -56,11 +51,6 @@ export default function AnnouncementBar() {
               <span className="hidden sm:inline text-brand-border">|</span>
               <span className="text-brand-gold font-semibold">
                 Register for {pricing.regularPriceFormatted}
-              </span>
-              <span className="hidden sm:inline text-brand-border">|</span>
-              <span className="inline-flex items-center gap-1 text-brand-gold font-semibold">
-                <Trophy className="w-3 h-3 text-brand-gold" />
-                Prize Pool: {prizePool.totalFormatted}
               </span>
             </>
           )}
