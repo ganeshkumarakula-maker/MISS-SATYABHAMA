@@ -2,7 +2,7 @@
  * Site Configuration
  *
  * Centralized official information for Miss Satyabhama Traditional Fashion Show.
- * Source of truth for event details, location, prize pool, contact, and audition registration.
+ * Source of truth for event details, location, contact, and audition registration.
  */
 
 const siteConfig = {
@@ -40,20 +40,6 @@ const siteConfig = {
   registrationUrl:
     import.meta.env.VITE_REGISTRATION_URL ||
     'https://docs.google.com/forms/d/e/1FAIpQLSfULiFVehJRGyT9G9KQKjpnSyL9KCYtSlt3JJ5k9SlZ22GwzQ/viewform?usp=dialog',
-
-  // Official Prize Pool Configuration (Source of Truth — Mandatory Display)
-  prizePool: {
-    heading: 'BIG OPPORTUNITIES. BIGGER REWARDS.',
-    subheading: 'Compete for a Total Prize Pool of ₹1,50,000.',
-    total: 150000,
-    totalFormatted: '₹1,50,000',
-    firstPrize: 75000,
-    firstPrizeFormatted: '₹75,000',
-    secondPrize: 50000,
-    secondPrizeFormatted: '₹50,000',
-    thirdPrize: 25000,
-    thirdPrizeFormatted: '₹25,000',
-  },
 
   // Audition-First System Configuration
   audition: {
@@ -112,9 +98,6 @@ const siteConfig = {
     },
   },
 }
-
-// Backwards-compatible alias for prizePool
-siteConfig.prizes = siteConfig.prizePool
 
 // Backwards-compatible alias for pricing (campaign)
 siteConfig.campaign = siteConfig.pricing

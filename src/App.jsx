@@ -2,7 +2,6 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import MobileStickyCTA from './components/MobileStickyCTA'
 import Hero from './sections/Hero'
-import PrizePoolSection from './sections/PrizePoolSection'
 import GallerySection from './sections/GallerySection'
 import About from './sections/About'
 import CategoriesSection from './sections/CategoriesSection'
@@ -18,17 +17,15 @@ function App() {
 
       {/* Main Content Sections:
           1. HOME / HERO (#home)
-          2. PRIZE POOL (#prizes)
-          3. GALLERY (#gallery)
-          4. ABOUT MISS SATYABHAMA (#about)
-          5. CONTESTANT CATEGORIES (#categories)
-          6. AUDITION PROCESS (#audition)
-          7. THE EVENT / IMPORTANT INFORMATION (#event)
-          8. CONTACT (#contact)
+          2. GALLERY (#gallery)
+          3. ABOUT MISS SATYABHAMA (#about)
+          4. CONTESTANT CATEGORIES (#categories)
+          5. AUDITION PROCESS (#audition)
+          6. THE EVENT / IMPORTANT INFORMATION (#event)
+          7. CONTACT (#contact)
       */}
       <main className="flex-1">
         <Hero />
-        <PrizePoolSection />
         <GallerySection />
         <About />
         <CategoriesSection />
